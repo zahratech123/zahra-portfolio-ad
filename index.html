@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zahra Zaranwala | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Zahra<span>Tech</span></div>
+
+    <nav id="navMenu" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#timeline">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero reveal">
+    <div class="hero-text">
+      <p class="small-text">HELLO, I'M</p>
+      <h1>Zahra Zaranwala</h1>
+      <h2><span id="typing"></span></h2>
+      <p class="hero-desc">
+        Electronics & Communication Engineering student passionate about
+        AI, Embedded Systems, Automation, and Smart Technologies.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="assets/Zahra_Resume.pdf" class="btn secondary" download>Download Resume</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/profile.jpg" alt="Zahra Zaranwala">
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats reveal">
+    <div class="stat-card">
+      <h3 class="counter" data-target="2100">0</h3>
+      <p>LinkedIn Followers</p>
+    </div>
+    <div class="stat-card">
+      <h3 class="counter" data-target="50">0</h3>
+      <p>Technical Posts</p>
+    </div>
+    <div class="stat-card">
+      <h3 class="counter" data-target="40">0</h3>
+      <p>Certifications</p>
+    </div>
+    <div class="stat-card">
+      <h3 class="counter" data-target="3">0</h3>
+      <p>NCC Medals</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section reveal">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+      <p>
+        I’m Zahra Zaranwala, an ECE student focused on Artificial Intelligence,
+        Embedded Systems, Signal Processing, and future Robotics/Automation.
+        I enjoy combining engineering fundamentals with practical learning through
+        projects, workshops, certifications, and leadership experiences.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section reveal">
+    <h2 class="section-title">Tech Stack</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">MATLAB</div>
+      <div class="skill">GitHub</div>
+      <div class="skill">AI Basics</div>
+      <div class="skill">Machine Learning</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section reveal">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="cards-grid">
+      <div class="project-card">
+        <h3>Second-Order Active Low-Pass Filter</h3>
+        <p>Designed and realized using IC 741 for 100 kHz cutoff frequency.</p>
+        <span class="tag">ECE Project</span>
+      </div>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio showcasing projects, certifications, and achievements.</p>
+        <span class="tag">Web Dev</span>
+      </div>
+
+      <div class="project-card">
+        <h3>Calculator Web App</h3>
+        <p>A beginner-friendly calculator project built with HTML, CSS, and JavaScript.</p>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="section reveal">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ai">AI/ML</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="leadership">Leadership</button>
+    </div>
+
+    <div class="cards-grid">
+      <div class="cert-card" data-category="leadership">
+        <h3>Google Student Ambassador</h3>
+        <p>Leadership, campus engagement, communication and teamwork.</p>
+      </div>
+
+      <div class="cert-card" data-category="ai">
+        <h3>Machine Learning Fundamentals</h3>
+        <p>Learned ML concepts, predictive models, and evaluation basics.</p>
+      </div>
+
+      <div class="cert-card" data-category="web">
+        <h3>HTML for Beginners</h3>
+        <p>Built strong foundations in HTML structure and web page creation.</p>
+      </div>
+
+      <div class="cert-card" data-category="ai">
+        <h3>Generative AI</h3>
+        <p>Explored LLMs, prompt engineering, and ethical AI applications.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="section reveal">
+    <h2 class="section-title">My Journey</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Government Engineering College, Dahod</h3>
+          <p>B.E. in Electronics & Communication Engineering</p>
+          <span>2023 – Present</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Google Student Ambassador</h3>
+          <p>Represented college in technical initiatives and student leadership.</p>
+          <span>Achievement</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Agnirva Space Internship</h3>
+          <p>Explored space-tech concepts and scientific learning.</p>
+          <span>Internship / Exposure</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section reveal">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-box">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> your-email@example.com</p>
+        <p><strong>GitHub:</strong> github.com/zahratech123</p>
+        <p><strong>LinkedIn:</strong> linkedin.com/in/your-linkedin</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top">↑</button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Zahra Zaranwala | Built with passion 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
